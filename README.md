@@ -1,5 +1,7 @@
 # Angular SSR storefront
 
+**Live demo:** https://ziadtaham.github.io/ecommerce-fullstack-app/
+
 An Angular 17 frontend for a storefront, using RouteMisr's external e-commerce API. The backend and payment processing are not implemented in this repository.
 
 ## What is here
