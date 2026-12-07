@@ -71,7 +71,7 @@
         <div class="border-2 border-teal-400 " >
          <div [routerLink]="['/details' , product.id]"> <img [src]="product.imageCover" alt="" class="w-fit">
           <h3 class="text-sm">{{product.category.name}}</h3>
-          <h4 class="text-xs">{{product.title.split("",2).join("")}}</h4>
+          <h4 class="text-xs leading-tight" style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">{{product.title}}</h4>
 
           <div class="flex justify-between items-center">
             <span>{{product.price}}$</span>
