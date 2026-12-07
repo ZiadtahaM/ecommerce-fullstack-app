@@ -67,7 +67,7 @@
 <section class="container mx-auto">
   <div class="row flex flex-wrap justify-center">
     @for (product of productlist.slice(0,16) |searching:searchQuery; track product.id) {
-      <div class="min-h-20 md:w-1/2 lg:w-1/3 xl:w-1/6 p-2">
+      <div class="min-h-20 w-1/2 lg:w-1/3 xl:w-1/4 p-2">
         <div class="border-2 border-teal-400 " >
          <div [routerLink]="['/details' , product.id]"> <img [src]="product.imageCover" alt="" class="w-fit">
           <h3 class="text-sm">{{product.category.name}}</h3>
