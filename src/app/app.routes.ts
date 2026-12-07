@@ -27,17 +27,17 @@ export const routes: Routes = [
         {path:'register',component:RegisterComponent},
   
     ]},
-    {path:'',component:BlankLayoutComponent, canActivate:[authGuard],children:[
+    {path:'',component:BlankLayoutComponent,children:[
         {path:'',redirectTo:'home',pathMatch:'full'},
         {path:'products',component:ProductsComponent,},
         {path:'brands',component:BrandsComponent},
         {path:'categories',component:CategoriesComponent},
-        {path:'cart',component:CartComponent},
+        {path:'cart',component:CartComponent, canActivate:[authGuard]},
         {path:'home',component:HomeComponent},
-        {path:'wish-list',component:WishListComponent},
+        {path:'wish-list',component:WishListComponent, canActivate:[authGuard]},
         { path: 'details/:id', component: DetailsComponent },
-        { path: 'allorders', component: AllordersComponent },
-        { path: 'orders/:id', component: OrdersComponent },
+        { path: 'allorders', component: AllordersComponent, canActivate:[authGuard] },
+        { path: 'orders/:id', component: OrdersComponent, canActivate:[authGuard] },
         { path: 'brandsspec/:id', component: BrandsspecComponent }
     ]},
 
