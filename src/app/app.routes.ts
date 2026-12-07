@@ -21,12 +21,6 @@ import { WishListComponent } from './components/wish-list/wish-list.component';
 
 
 export const routes: Routes = [
-    {path:'',component:AuthLayoutComponent, canActivate:[aynelaGuard] , children:[
-        {path:'', redirectTo:'login', pathMatch:'full'},
-        {path:'login',component:LoginComponent},
-        {path:'register',component:RegisterComponent},
-  
-    ]},
     {path:'',component:BlankLayoutComponent,children:[
         {path:'',redirectTo:'home',pathMatch:'full'},
         {path:'products',component:ProductsComponent,},
@@ -39,6 +33,12 @@ export const routes: Routes = [
         { path: 'allorders', component: AllordersComponent, canActivate:[authGuard] },
         { path: 'orders/:id', component: OrdersComponent, canActivate:[authGuard] },
         { path: 'brandsspec/:id', component: BrandsspecComponent }
+    ]},
+    {path:'',component:AuthLayoutComponent, canActivate:[aynelaGuard] , children:[
+        {path:'', redirectTo:'login', pathMatch:'full'},
+        {path:'login',component:LoginComponent},
+        {path:'register',component:RegisterComponent},
+  
     ]},
 
 
