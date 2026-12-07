@@ -10,6 +10,7 @@ import { Component, inject } from '@angular/core';
   styleUrl: './nav-blank.component.scss'
 })
 export class NavBlankComponent {
+ loggedIn = typeof localStorage !== 'undefined' && localStorage.getItem('usertoken') !== null;
  private readonly _AuthLoginService=inject(AuthLoginService)
  hamada(){
   this._AuthLoginService.logOut()
